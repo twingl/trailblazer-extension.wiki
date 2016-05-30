@@ -1,0 +1,13 @@
+# Trailblazer
+
+The extension for Google Chrome
+
+## Contributing
+
+Want to help out with the development of Trailblazer? Look at these resources:
+
+- Trailblazer's [Code of Conduct](https://trailblazing.community/t/code-of-conduct/38)
+- The [discussion forums](https://trailblazing.community)
+- The [Contributor License Agreement]()
+
+and then see the Getting Started guide.
