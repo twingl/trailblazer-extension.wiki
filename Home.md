@@ -10,4 +10,4 @@ Want to help out with the development of Trailblazer? Look at these resources:
 - The [discussion forums](https://trailblazing.community)
 - The [Contributor License Agreement]()
 
-and then see the Getting Started guide.
+and then see the [Getting Started](https://github.com/twingl/trailblazer-wash/wiki/Getting-Started) guide.
