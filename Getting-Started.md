@@ -93,4 +93,4 @@ That's it - you're set up. Now you can start making changes.
 
 ## Next steps
 
-Check out the [app architecture]() page and see where certain parts of the app are located
+Check out the [extension architecture](https://github.com/twingl/trailblazer-wash/wiki/Extension-Architecture) page and see where certain parts of the app are located
