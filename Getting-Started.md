@@ -83,6 +83,8 @@ https://YOUR_EXTENSION_ID_FROM_CHROME.chromiumapp.org/
 
 The Extension ID is visible in <chrome://extensions/> - in the screenshot above, the ID is highlighted, so that redirect URI would look like `https://imjkblmgiimaaaaffoojepkpeocejghb.chromiumapp.org/`
 
+Don't just copy the one in this guide, though - it's different for every browser, so copy the ID from your browser and form the link from that.
+
 Once you've done that, hit save and then you should be able to sign in to the extension.
 
 ---
