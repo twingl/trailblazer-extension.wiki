@@ -36,3 +36,33 @@ git clone git@github.com:yourgithubusername/trailblazer-wash.git
 
 That will create a directory `trailblazer-wash`, and pull down all of the history of the project into it (which might take a while depending on the speed of your internet connection. Coffee passes the time well :sparkles: :coffee: :sparkles:)
 
+When that's done, install all of software necessary to build the extension. Fortunately, this is simple:
+
+```sh
+npm install
+```
+
+### Set up your development copy
+
+Now that the code is on your machine, it's time to create a configuration for it. Remember when you created that OAuth application earlier? Now you need to put it, along with some other information, into a file called `.env` in the top level folder of the repo.
+
+The file should look like this (`anciqira37cmr3wnig8cargkrgu3cakmu3aci` is a fake, example client ID):
+
+```conf
+# .env
+CLIENT_ID=anciqira37cmr3wnig8cargkrgu3cakmu3aci
+API_HOST=https://app.trailblazer.io
+LOGGING_ENABLED=true
+```
+
+Save that, and build the extension for the first time:
+
+```sh
+npm run build
+```
+
+That command should take anywhere between 3 seconds and a minute to finish (really depends on your computer), but when it's done the extension has been built. Check and see what's in the `build/` directory if you're curious.
+
+### Load the extension in Chrome
+
+Visit [chrome://extensions](chrome://extensions) and turn on "developer mode" - this will allow you to load what's called an unpacked extension; the code you've just built.
