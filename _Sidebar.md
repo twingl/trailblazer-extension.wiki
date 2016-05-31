@@ -1,6 +1,6 @@
 **Getting Started**
 - [Why Trailblazer exists](https://blog.trailblazer.io/as-we-may-learn-9c2aacb0a8fb)
-- [Guide](https://github.com/twingl/trailblazer-wash/wiki/Getting-Started)
+- [Setup Guide](https://github.com/twingl/trailblazer-wash/wiki/Getting-Started)
 - [Architecture](https://github.com/twingl/trailblazer-wash/wiki/Extension-Architecture)
 
 **Important Links**
