@@ -65,4 +65,30 @@ That command should take anywhere between 3 seconds and a minute to finish (real
 
 ### Load the extension in Chrome
 
-Visit [chrome://extensions](chrome://extensions) and turn on "developer mode" - this will allow you to load what's called an unpacked extension; the code you've just built.
+Visit <chrome://extensions> and turn on "developer mode" - this will allow you to load what's called an unpacked extension; the code you've just built.
+
+![Trailblazer Extensions entry](http://static.twin.gl/trailblazer-wash/img/extensions-listing.png)
+
+Once you've loaded the unpacked extension, it'll open the onboarding interface - that means it's working, but we aren't done yet. If you try and sign in, the API won't let you and instead will show an error about authentication failing. This is normal: we haven't told the API anything about what to do with your extension yet.
+
+Go back to the [Trailblazer Developer console](https://api.trailblazer.io/oauth/applications) and click 'Details' on the application you created before (where you got `Client ID` from).
+
+Down the bottom of the page, click the 'Edit' button. In the text field for 'Redirect URIs', we need to add a special link so that the API will give us back the required information to sign in.
+
+This link looks like this:
+
+```
+https://YOUR_EXTENSION_ID_FROM_CHROME.chromiumapp.org/
+```
+
+The Extension ID is visible in <chrome://extensions/> - in the screenshot above, the ID is highlighted, so that redirect URI would look like `https://imjkblmgiimaaaaffoojepkpeocejghb.chromiumapp.org/`
+
+Once you've done that, hit save and then you should be able to sign in to the extension.
+
+---
+
+That's it - you're set up. Now you can start making changes.
+
+## Next steps
+
+Check out the [app architecture]() page and see where certain parts of the app are located
