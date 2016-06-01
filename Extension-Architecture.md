@@ -81,3 +81,4 @@ There are some fundamental issues with the current implementation, however. It r
 > There are a lot of problems with the extension right now: its source is laid out inconsistently (it's confusing), there are too many actions being thrown around, the action handlers create other actions, and there are probably just too many actions to begin with.
 > 
 > I'm thinking of ways to improve this, piece by piece, and I'll put these out in the open as they come. If you have ideas on how this could be improved, please bring them up - discussion is definitely required around this one.
+> -G
