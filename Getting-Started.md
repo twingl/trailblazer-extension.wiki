@@ -11,6 +11,7 @@ First, though, you'll need to set up the extension on your machine.
 - Some software
   - Node 5.9 or newer (we use [nvm](https://github.com/twingl/trailblazer-wash/wiki/Using-NVM) to manage this)
   - npm 3.7 or newer
+  - [EditorConfig plugin](http://editorconfig.org/) added to your editor of choice
 - A GitHub account
 - A Trailblazer account (make sure you can sign in and [view the developer console](https://app.trailblazer.io/oauth/applications))
 
