@@ -66,11 +66,13 @@ That command should take anywhere between 3 seconds and a minute to finish (real
 
 ### Load the extension in Chrome
 
-Visit <chrome://extensions> and turn on "developer mode" - this will allow you to load what's called an unpacked extension; the code you've just built.
+Visit [chrome://extensions](chrome://extensions) and turn on "developer mode" (this is a check box up the top of the page). Turning this on will give you the option to "Load unpacked extension...", letting you pick a folder on your computer and loading it into Chrome as an extension.
+
+Do this now: click the button and navigate to your copy of the extension. You should choose the base project directory - the one that contains `manifest.json` (this is the file that Chrome checks for when attempting to load extensions like this).
 
 ![Trailblazer Extensions entry](http://static.twin.gl/trailblazer-wash/img/extensions-listing.png)
 
-Once you've loaded the unpacked extension, it'll open the onboarding interface - that means it's working, but we aren't done yet. If you try and sign in, the API won't let you and instead will show an error about authentication failing. This is normal: we haven't told the API anything about what to do with your extension yet.
+Once you've loaded the unpacked extension, your extensions list should include an entry for Trailblazer like the screenshot above. It will also open the onboarding interface immediately (something that is designed to happen when the extension is installed) - that means it's working, but we aren't quite done setting it up yet. If you try and sign in, the API won't let you and instead will show an error about authentication failing. This is normal: we haven't yet told the API about this copy of the extension.
 
 Go back to the [Trailblazer Developer console](https://api.trailblazer.io/oauth/applications) and click 'Details' on the application you created before (where you got `Client ID` from).
 
