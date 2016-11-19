@@ -32,7 +32,7 @@ Make sure you're signed in to GitHub, and start by forking this repository.
 Then you'll want to clone your copy of the code by running the following command in a terminal (or use the [GitHub git client](https://desktop.github.com/)):
 
 ```sh
-git clone git@github.com:yourgithubusername/trailblazer-wash.git
+git clone https://github.com/yourgithubusername/trailblazer-extension.git
 ```
 
 That will create a directory `trailblazer-wash`, and pull down all of the history of the project into it (which might take a while depending on the speed of your internet connection. Coffee passes the time well :sparkles: :coffee: :sparkles:)
@@ -96,4 +96,4 @@ That's it - you're set up. Now you can start making changes.
 
 ## Next steps
 
-Check out the [extension architecture](https://github.com/twingl/trailblazer-wash/wiki/Extension-Architecture) page and see where certain parts of the app are located
+Check out the [extension architecture](https://github.com/twingl/trailblazer-extension/wiki/Extension-Architecture) page and see where certain parts of the app are located
