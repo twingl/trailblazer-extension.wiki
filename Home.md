@@ -11,4 +11,4 @@ Want to help out with the development of Trailblazer? Look at these resources:
 - Trailblazer's [reason for being](https://blog.trailblazer.io/as-we-may-learn-9c2aacb0a8fb)
 - The [Contributor License Agreement](https://gist.github.com/4f7d2735ced6d47533bac601a785becc)
 
-and then see the [Getting Started](https://github.com/twingl/trailblazer-wash/wiki/Getting-Started) guide.
+and then see the [Getting Started](https://github.com/twingl/trailblazer-extension/wiki/Getting-Started) guide.
