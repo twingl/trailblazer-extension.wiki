@@ -59,20 +59,20 @@ The UI - popup, trail, and onboarding - are all built with React (JSX), and *mos
 - `src/style/main-ui.manifest.scss` the main stylesheet for the UI
 - `src/markup/main-ui.html` the anchor for the app to be run (linked to throughout the code)
 
-The Trail view itself warrants a little more explanation. The core of it is in the [Trail component (trail.js)](https://github.com/twingl/trailblazer-wash/blob/master/src/components/trail.js) which manages the layout of the graph. It's implemented using [ngraph](https://github.com/anvaka/ngraph), which has a very nice model for managing the graph data, and clear separation of concerns between the data structure, the layout algorithm, and the renderer (which is implemented in React + SVG here).
+The Trail view itself warrants a little more explanation. The core of it is in the [Trail component (trail.js)](https://github.com/twingl/trailblazer-extension/blob/master/src/components/trail.js) which manages the layout of the graph. It's implemented using [ngraph](https://github.com/anvaka/ngraph), which has a very nice model for managing the graph data, and clear separation of concerns between the data structure, the layout algorithm, and the renderer (which is implemented in React + SVG here).
 
 ### Background Process
 
 `src/scripts/background.js`
 
 The background process is responsible for basically everything. When it starts up, it
-- (If needed) creates the [IndexedDB stores](https://github.com/twingl/trailblazer-wash/blob/master/src/db.js) used to store all of the nodes and assignments locally
+- (If needed) creates the [IndexedDB stores](https://github.com/twingl/trailblazer-extension/blob/master/src/db.js) used to store all of the nodes and assignments locally
 - Initializes the extension UI state (i.e. the browser action icon)
 - Runs any update or install hooks that trigger from the extension lifecycle
 - Instantiates the flux dispatcher and stores
-  - It also does [some plumbing](https://github.com/twingl/trailblazer-wash/blob/master/src/scripts/background.js#L104) with chrome runtime messaging to ensure we can send events to listeners in any part of the extension, not just the same process, as well as handle queries to stores outside of the background process.
-- Sets up listeners for all of the [Chrome events we care about](https://github.com/twingl/trailblazer-wash/blob/master/src/background/chrome-events.js)
-- Set up listeners for certain Chrome events so we can inject a [content script](https://github.com/twingl/trailblazer-wash/blob/master/src/background/content-scripts.js) at an opportune time
+  - It also does [some plumbing](https://github.com/twingl/trailblazer-extension/blob/master/src/scripts/background.js#L104) with chrome runtime messaging to ensure we can send events to listeners in any part of the extension, not just the same process, as well as handle queries to stores outside of the background process.
+- Sets up listeners for all of the [Chrome events we care about](https://github.com/twingl/trailblazer-extension/blob/master/src/background/chrome-events.js)
+- Set up listeners for certain Chrome events so we can inject a [content script](https://github.com/twingl/trailblazer-extension/blob/master/src/background/content-scripts.js) at an opportune time
 
 The event handling is based on the Flux architecture, with Chrome events being at the heart of it. When tabs change, action creators are called and data flows through the system. If you open up the log of `background.js` and look at the output as you browse, that should paint a picture of what goes on.
 
